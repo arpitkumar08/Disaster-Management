@@ -11,9 +11,7 @@ import MissingPerson from './pages/MissingPerson'
 const App = () => {
   return (
     <Routes>
-      {/* Layout as the parent wrapper */}
       <Route path="/" element={<Layout />}>
-        {/* Nested pages rendered inside <Outlet /> */}
         <Route index element={<Dashboard />} />
         <Route path="missing-persons" element={<MissingPerson />} />
         <Route path="disasters" element={<Disasters />} />
